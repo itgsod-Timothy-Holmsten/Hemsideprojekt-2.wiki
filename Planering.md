@@ -1,4 +1,4 @@
-* 1 Planering
+1 Planering
 
 1.1 ## Kundplanering
 
