@@ -1,6 +1,6 @@
 1 Planering
 
-1.1 ## Kundplanering
+1.1 Kundplanering
 
 1.2 ## Målgrupp, Personas och Scenarios
 
