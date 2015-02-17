@@ -1,11 +1,11 @@
-# Planering
+1 # Planering
 
-## Kundplanering
+1.1 ## Kundplanering
 
-## Målgrupp, Personas och Scenarios
+1.2 ## Målgrupp, Personas och Scenarios
 
-## Mockup
+1.3 ## Mockup
 
-## CRAP, Rule of Thirds & Målgruppsanpassning
+1.4 ## CRAP, Rule of Thirds & Målgruppsanpassning
 
-## Flödescchema / Sitemap
+1.5 ## Flödescchema / Sitemap
