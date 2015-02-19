@@ -6,7 +6,11 @@ Kunden är svenska grundskolor från årskurs 1-9 som letar efter en välgjord o
 
 ## **Målgrupp, Personas och Scenarios**
 
-Användarna av sidan kommer vara föräldrar, elever samt lärare som vill hitta information om skolan på ett snabbt och enkelt sätt. 
+### Målgrupp
+Användarna av sidan kommer vara föräldrar, elever samt lärare som vill hitta information om skolan på ett snabbt och enkelt sätt.
+
+### Personas
+Målet med att besöka hemsidan är att det ska vara snabbt och enkelt att hitta information om skolan samt kunna dela information om skolan på ett enkelt sätt.
 
 ### Scenarion 
 
