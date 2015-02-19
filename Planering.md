@@ -1,7 +1,7 @@
 # **Planering**
 
 ## **Kundbeskrivning**
-Kunden är svenska grundskolor från årskurs 1-9 som inte har någon hemsida för deras skola. Hemsidan är gjord för den grundskola som letar efter en enkel men välgjord hemsida som föräldrar, elever och lärare kan ha användning av för att hitta eller dela information om skolan.  
+Kunden är svenska grundskolor från årskurs 1-9 som inte har någon hemsida för deras skola eller helt enkelt letar efter en snygg och välgjord hemsida. Hemsidan är gjord för den grundskola som letar efter en enkel men välgjord hemsida som föräldrar, elever och lärare kan ha användning av för att hitta eller dela information om skolan.  
 
 ## **Målgrupp, Personas och Scenarios**
 
