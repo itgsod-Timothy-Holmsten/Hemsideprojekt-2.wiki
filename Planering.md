@@ -15,6 +15,8 @@ Det ska vara enkelt för föräldern att kunna förstå hur sitt barn blir behan
 
 För eleven så kommer det vara enkelt att till exempel hitta vilken maträtt som serveras för dagen eller läsa om vad som händer på skolan.
 
+Läraren ska kunna dela eller skriva om skolan på ett enkelt sätt för att nå ut till elever och föräldrar.
+
 ### Scenarion 
 
 ##### Scenario ett
