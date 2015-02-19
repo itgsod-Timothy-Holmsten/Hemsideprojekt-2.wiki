@@ -11,6 +11,10 @@ Användarna av sidan kommer vara föräldrar, elever samt lärare som vill hitta
 ### Personas
 Målet med att besöka hemsidan är att det ska vara snabbt och enkelt att hitta information om skolan samt kunna dela information om skolan på ett enkelt sätt.
 
+Det ska vara enkelt för föräldern att kunna förstå hur sitt barn blir behandlad på sin skola av lärare och hur lärarna arbetar för att sitt barn ska få så bra som möjligt på skolan.
+
+För eleven så kommer det vara enkelt att till exempel hitta vilken maträtt som serveras för dagen eller läsa om vad som händer på skolan.
+
 ### Scenarion 
 
 ##### Scenario ett
