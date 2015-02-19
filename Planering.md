@@ -6,7 +6,7 @@ Kunden är svenska grundskolor från årskurs 1-9 som letar efter en välgjord o
 
 ## **Målgrupp, Personas och Scenarios**
 
-Användarna av sidan kommer vara föräldrar, elever samt lärare som vill hitta information om skolan. 
+Användarna av sidan kommer vara föräldrar, elever samt lärare som vill hitta information om skolan på ett snabbt och enkelt sätt. 
 
 ### Scenarion 
 
