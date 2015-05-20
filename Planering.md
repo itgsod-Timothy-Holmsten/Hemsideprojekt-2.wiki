@@ -23,7 +23,7 @@ Läraren ska kunna dela eller skriva om skolan på ett enkelt sätt för att nå
 En förälder till en elev på skolan vill anmäla sitt barn sjukt men vet inte telefonnumret till skolan. Föräldern sätter sig då vid datorn och surfar in på skolans hemsida och kan där hitta information om hur man sjukanmäler sitt barn.
 ___
 ##### Scenario två
-En elev på skolan vill veta vad det blir för mat för dagen och frågar runt i klassen men det är ingen som vet. Då surfar eleven in på skolans hemsida och kan där se matsedeln för hela veckan och då ta reda på vilken mat det blir för dagen.
+En förälder vill veta hur arbetslagen på skolan ser ut och går därför in på hemsidan och kan lätt läsa om lärarna i de olika arbetslagen.
 ___
 ##### Scenario tre
 En lärare har stora nyheter att berätta om skolan men vet inte hur det ska nås till eleverna på ett effektivt sätt. Läraren kommer då på att alla elever använder skolans hemsida varje dag och kan se nyheter därifrån. Läraren tar då och skriver om sina nyheter och lägger upp det på skolans hemsida.
